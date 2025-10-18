@@ -1,5 +1,5 @@
 #include"Monster.h"
-int mainfunc()
+int MAINFUNC()
 {
 
 }
